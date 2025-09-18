@@ -250,3 +250,13 @@ def success(request):
 #        description=good  
 
 #       submit       ===>method=post(name=sam, price=123, description=good  )/order
+
+
+
+
+
+print(" hello, I am arun i cloned the project ")
+print(" hello, I am arun i cloned the project1 ")
+print(" hello, I am arun i cloned the project2 ")
+print(" hello, I am arun i cloned the project3 ")
+print(" hello, I am arun i cloned the project4 ")
