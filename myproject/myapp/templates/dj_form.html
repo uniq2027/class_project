@@ -1,0 +1,34 @@
+
+<form method="POST">
+   {% csrf_token %}
+        {{ get_form.as_p }}
+        <button type="submit">Submit</button>
+</form>
+
+
+
+
+
+
+
+<!-- {{ get_form.as_p }}
+
+get_form is a Django form object passed from the view to the template.
+
+.as_p is a method that renders each form field wrapped in a <p> tag for basic formatting.
+Example:
+
+
+
+Other rendering options:
+
+{{ form.as_table }} → renders form fields in a <table>.
+
+{{ form.as_ul }} → renders form fields inside <li> elements.
+
+You can also render each field manually with {{ form.field_name }} for more control. -->
+
+
+
+
+

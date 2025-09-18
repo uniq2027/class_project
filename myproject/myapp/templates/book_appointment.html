@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Book Appointment</title>
+</head>
+<body>
+    <h2>Book an Appointment</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}   <!-- Form fields render pannidum -->
+        <button type="submit">Book</button>
+    </form>
+
+    {% if form.errors %}
+        <div style="color:red;">
+            {{ form.errors }}
+        </div>
+    {% endif %}
+</body>
+</html>

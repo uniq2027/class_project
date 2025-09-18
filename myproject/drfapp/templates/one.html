@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Frontend with REST API</title>
+</head>
+<body>
+    <h2>Users</h2>
+    <ul id="user-list"></ul>
+
+    <script>
+        // Call Django REST API
+        fetch("http://127.0.0.1:8000/api/users/")
+            .then(response => response.json())
+            .then(data => {
+                let userList = document.getElementById("user-list");
+                data.forEach(user => {
+                    let li = document.createElement("li");
+                    li.textContent = user.username;
+                    userList.appendChild(li);
+                });
+            });
+    </script>
+</body>
+</html>
